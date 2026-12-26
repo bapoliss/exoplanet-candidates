@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use candidates, TTV measurements, or ephemerides from this catalog, please cite it as below."
+title: "TESS and Kepler Exoplanet Candidates Catalog"
+type: dataset
+version: "1.0.0"
+date-released: "2026-12-26"
+license: CC-BY-4.0
+authors:
+  - family-names: "Polymeras"
+    given-names: "Evangelos"
+    orcid: "https://orcid.org/0009-0003-5669-4304"
+    email: "bpolymeras@gmail.com"
+    city: "Thessaloniki"
+    country: "GR"
+keywords:
+  - exoplanets
+  - TESS
+  - Kepler
+  - transit photometry
+  - transit timing variations
+abstract: >-
+  An independent catalog of vetted exoplanet transit candidates, transit timing
+  variation (TTV) systems, and revised orbital periods identified in public NASA
+  TESS and Kepler photometry.
