@@ -1,6 +1,6 @@
 target,tic,category,catalog_period_days,revised_or_measured_period_days,ttv_amplitude_hours,prior_status,notes
 TIC 364561528 (outer),364561528,ttv_and_new_candidate,,26.889,24.0,unreported,Second giant; three-dimensional two-planet N-body fit matches all 27 transits of both planets within 7 min; 1.00 +/- 0.08 MJ; see dossiers/tic-364561528.md
-CTOI 364561528.01,364561528,ttv_and_period_correction,12.781,12.819,11.0,unreported,Inner giant of the same star; 1.66 +/- 0.14 MJ; listed clock is 7.7 d off in January 2027; Gaia photometry of 19 February 2019 catches a transit that the fit expects and a steady clock does not
+CTOI 364561528.01,364561528,ttv_and_period_correction,12.781,12.819,11.0,unreported_on_exofop,Inner giant of the same star; 1.66 +/- 0.14 MJ; ExoFOP has 12.781 d and 12.766 d and those clocks are 7.7 and 10.8 d off in January 2027; the search table of RAVEN has 12.8216 d; Gaia photometry of 19 February 2019 catches a transit that the fit expects and a steady clock does not
 TOI-6293.02,34977731,ttv_and_period_correction,405.08,40.48,6.0,unreported,Mutual 4-6 h TTVs with TOI-6293.01 (13.37 d); N-body masses ~82 M_Earth (72-99) and ~127 M_Earth (99-151); predicted unseen egress at BTJD 3209.06 confirmed in Sector 70
 TOI-2892.01,340559155,ttv_perturber,14.9507,14.9507,5.55,unreported,26 transits trace smooth TTV wave (-3.8 to +1.75 h) consistent with non-transiting ~30 d planet of 25-65 M_Earth
 TOI-1287.01,352764091,ttv_anomaly,9.6,9.6,10.5,unreported,V=9.2 star at 302 ly; transits up to 31.7 h late vs catalog and 10.5 h nonlinear; non-transiting perturber
@@ -16,5 +16,5 @@ TOI-4349.01,,period_correction,749.16,46.821,,unreported,M dwarf at 236 ly; 2.3 
 TOI-5311.01,,period_correction,39.0537,19.5289,,unreported,Cool dwarf (3793 K); three 3% transits at BTJD 2453.710 2492.768 and 3254.397
 TOI-5633.01,,period_correction,17.2837,5.762,,unreported,6.5 R_Earth; six transits
 TOI-6033.01,,period_correction,18.040,18.116,,unreported,Refined ephemeris period
-HIP 90212,51079186,single_transit_period,,5.29345,,period_in_nasa_tce,V=8.05 star at 156 ly; listed as CTOI 51079186.01 from one transit and without a period; 12 transits (T0 BTJD 1658.704) of 639 ppm; 2.8 +/- 0.1 R_Earth; FPP 2.5%; one public list rejects it
+HIP 90212,51079186,single_transit_period,,5.29345,,period_in_nasa_tce,V=8.05 star at 156 ly; listed as CTOI 51079186.01 from one transit and without a period; 12 transits (T0 BTJD 1658.704) of 639 ppm; 2.8 +/- 0.1 R_Earth; FPP 2.5%; coracle-us/duo-transits narrowed it to 5.29/5.31/10.59/21.17 d in October 2026 and rejected it for inconsistent depths; the 12 depths here agree (chi2 9.5 for 11 dof)
 HD 11506,266680498,rv_period_hint,,25.896,,period_unreported,V=7.5 star at 167 ly; two transits (BTJD 2121.692 and 4271.080) previously noted without period; Keck RVs favor 25.896 d (~10-15 M_Earth) in 1 of 3 reductions
