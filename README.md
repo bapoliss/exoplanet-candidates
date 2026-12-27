@@ -1,8 +1,10 @@
 # TESS and Kepler Exoplanet Candidates
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25672583.svg)](https://doi.org/10.5281/zenodo.25672583)
+
 Catalog of vetted exoplanet transit candidates, transit timing variation (TTV) systems, and revised orbital periods found in public NASA TESS and Kepler photometry.
 
-Evangelos Polymeras (Thessaloniki, Greece) | ORCID: [0009-0003-5669-4304](https://orcid.org/0009-0003-5669-4304) | Contact: `bpolymeras@gmail.com`
+Evangelos Polymeras (Thessaloniki, Greece) | ORCID: [0009-0003-5669-4304](https://orcid.org/0009-0003-5669-4304) | Zenodo DOI: [10.5281/zenodo.25672584](https://doi.org/10.5281/zenodo.25672584) ([latest](https://doi.org/10.5281/zenodo.25672583)) | Contact: `bpolymeras@gmail.com`
 
 All entries below are unconfirmed planet candidates from archival space photometry. Follow-up photometry, high-resolution imaging, and radial-velocity measurements are welcome.
 
