@@ -2,8 +2,8 @@ cff-version: 1.2.0
 message: "If you use candidates, TTV measurements, or ephemerides from this catalog, please cite it as below."
 title: "TESS and Kepler Exoplanet Candidates Catalog"
 type: dataset
-version: "1.2.0"
-date-released: "2026-12-27"
+version: "1.3.0"
+date-released: "2026-12-28"
 doi: "10.5281/zenodo.25672583"
 identifiers:
   - type: doi
