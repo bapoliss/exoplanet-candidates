@@ -1,0 +1,18 @@
+star,note,other_names,tic,v_mag,period_d,t0_btjd,duration_h,transits,depth_ppm,depth_err_ppm,radius_earth,distance_ly,rough_chance,prior_status,weak_point
+TYC 8636-376-1,2nd signal,,398829215,11.24,4.617042,1572.119,1.6,35,358,50,2.2,744,5 in 10,None found,"Grazing transit in a crowded field, and single transits are too weak to see. TESS observes the star until 14 March 2027"
+HIP 71639,"TOI-7952, 2nd signal",TOI-7952; HD 128582,128703021,6.06,10.46876,1604.111,2.7,10,108,33,1.5 to 1.8,111,5 in 10,"A. Torres Gamboa noted a marginal 75 ppm dip at twice this period (ExoFOP, 19 Dec 2026)",The star is so bright that the pixels cannot show where the light is lost
+TOI-1659,3rd signal,,288631580,10.08,2.07550,1684.241,1.9,204,89,21,1.0,400,5 in 10,None found,"The light seems to be lost 14 arcsec from the star (2.7 sigma), where no star is known"
+TOI-802,"HD 47252, 3rd signal",HD 47252; HIP 31134,167303382,8.27,2.03810,1327.518,1.8,411,19,3,0.4,92,5 in 10,None found,19 ppm is at the limit of what TESS can measure
+TOI-7715,3rd signal,TYC 123-431-1,200001699,11.95,10.20127,3996.911,1.5,4,1254,130,2.6,186,5 in 10,Raw row in eumemic/exoplanets,"Only 4 transits, all within 52 days, and Gaia hints that the star is double (RUWE 1.5)"
+TYC 7250-848-1,2nd signal,,124094573,12.04,1.54166,1572.279,0.6,67,515,67,1.7,359,5 in 10,Raw row in eumemic/exoplanets,"Lasts only 0.6 h, so single transits are weak"
+TYC 142-1205-1,24 Myr,,156506599,11.46,1.888256,1470.039,2.5,35,700,80,3.2,767,5 in 10,None found,"A faint star 2.8 arcsec away could imitate it, and the star itself varies by 1%"
+TIC 152439533,2nd signal,,152439533,12.88,12.12104,1447.747,2.2,10,1061,169,2.1,393,5 in 10,None found,"Five of the transits, seen only in the full-frame images, come out shallower there (784 +/- 230 ppm in one measurement, 528 +/- 261 in another)"
+TIC 383617106,2nd signal,,383617106,12.23,16.97981,1629.590,2.5,10,785,125,2.3,433,5 in 10,None found,"Shallower in the full-frame images (455 +/- 108 ppm), and a faint star 9 arcsec away is not excluded"
+TIC 339821053,,TYC 9250-1824-1,339821053,11.27,1.33275,1599.536,1.5,96,212,54,2.0,758,5 in 10,None found,"Only 3.7 sigma in the raw light, and the sectors disagree on where the light is lost"
+TIC 248554664,giant,,248554664,12.96,2.596178,2799.389,3.1,23,3493,173,8.9,1900,5 in 10,Raw row in ExoMiner++ 2.0,"Gaia velocities hint (2.7 sigma) at a companion of tens of Jupiter masses, which would make it a brown dwarf"
+TIC 63188984,"M dwarf, giant",,63188984,17.66,2.974259,3236.552,1.6,13,64645,3979,12.5,1103,5 in 10,NASA TCE; raw rows in ExoMiner++ 2.0 and NaAlSO4212H2O/tess-hunter-auto,"A brown dwarf or a very small star would look the same, and the star is too faint for Gaia velocities"
+TOI-7606,"2nd signal, giant",,63735024,11.66,8.750303,1500.474,2.9,12,1700,165,10 to 12,2668,4 in 10,Raw row in eumemic/exoplanets,"The dips are real, but the companion star 2 arcsec away may be the one that dims"
+TIC 419667529,3rd signal,,419667529,13.37,0.97860,1326.437,1.3,205,331,55,1.4,687,4 in 10,None found,A faint star 7 arcsec away is not excluded
+TIC 335824362,2nd signal,,335824362,13.56,4.65293,2066.322,5.0,11,1559,229,7.8,3002,4 in 10,None found,"Gaia velocities allow up to 37 Jupiter masses, so it may be a brown dwarf or a small star"
+TIC 11083646,2nd signal,TYC 4736-245-1,11083646,11.02,1821.38/n,2189.462,6.5,2,923,199,4.6,879,4 in 10,None found,"Two transits only, so the period is not known, and there is a faint star 1.9 arcsec away"
+TYC 9214-2364-1,,,453935115,11.97,1.170277,1572.366,1.7,127,1250,100,7.8,1848,4 in 10 at most,None found,"Grazing transit that a pair of stars in the background could imitate, and planets of this size are very rare so close to their star"
