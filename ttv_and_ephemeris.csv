@@ -25,7 +25,7 @@ TOI-553.02,161477033,ttv_anomaly,11.923,11.923,13.6,unreported,13.6 h late in Se
 TOI-6587.01,131312528,ttv_anomaly,17.012,17.012,11.4,unreported,11.4 h early
 TOI-2481.01,262258341,ttv_anomaly,11.995,11.995,7.0,unreported,7 h late in Sector 98
 TOI-6904.01,387294150,ttv_anomaly,16.827,16.827,7.0,times_in_lctools,M dwarf at 264 ly; 7 h early
-TOI-4349.01,,period_correction,749.16,46.821,,unreported,M dwarf at 236 ly; 2.3 R_Earth and 1.4x Earth insolation; caveat: 2.3 sigma pixel offset and 2.7 arcsec companion
+TOI-4349.01,,period_correction,749.16,46.821,,unreported,most likely period; third transit 4.0 sigma; 74.92 93.65 124.86 149.83 187.29 249.72 374.58 and 749.16 d also fit; M dwarf at 236 ly; 2.2 R_Earth and 1.4x Earth insolation; bound companion 2.7 arcsec away not separated by TESS
 TOI-5311.01,,period_correction,39.0537,19.5289,,unreported,Cool dwarf (3793 K); three 3% transits at BTJD 2453.710 2492.768 and 3254.397
 TOI-5633.01,,period_correction,17.2837,5.762,,unreported,6.5 R_Earth; six transits; dlab-anton/validated-exoplanets finds the same period independently (5.76232 d) and validated the planet with it on 30 December 2026
 TOI-6033.01,,period_correction,18.040,18.116,,unreported,Refined ephemeris period
